@@ -13,7 +13,7 @@
     "@sym-app/components": "workspace:^",
     "lucide-react": "^0.518.0",
     "nekoil-typedef": "workspace:^",
-    "next": "15.3.3",
+    "next": "15.5.29",
     "normalize.css": "^8.0.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
